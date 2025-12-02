@@ -1,40 +1,44 @@
-# Projet de Détection de Fraude à la Carte Bancaire
+# Credit Card Fraud Detection Project
 
-Ce projet vise à développer un système de détection de fraude à la carte bancaire en utilisant des techniques d'apprentissage automatique et d'analyse de données.
+This project aims to develop a highly accurate credit card fraud detection system using machine learning and data analysis techniques.
 
-## Structure du Projet
+## Project Structure
 
-- `Fraud_Detection_App/` : Application de détection de fraude
-- `assets_stage/` : Ressources et assets du projet
-- `fraud_detection_new_dataset.ipynb` : Notebook Jupyter contenant l'analyse et le modèle
-- `fraudTrain.csv` et `fraudTest.csv` : Jeux de données d'entraînement et de test
-- `creditcard.csv` : Jeu de données principal
-- `credit_card_fraud_detection_dashboard.pbix` : Tableau de bord Power BI
-- Documentation :
-  - `détection de la fraude à la carte bancaire.pdf`
-  - `Rapport_Detection_De_Fraude.pdf`
-  - `fraud_detection.pptx`
-  - `Detection_fraud_CB_planning.xlsx`
+Fraud_Detection_App/                     ← Fraud detection web application
+assets_stage/                            ← Project assets and resources
+fraud_detection_new_dataset.ipynb        ← Main Jupyter notebook (EDA + model training)
+fraudTrain.csv                           ← Training dataset
+fraudTest.csv                            ← Test dataset
+creditcard.csv                           ← Main credit card transaction dataset
+credit_card_fraud_detection_dashboard.pbix ← Power BI interactive dashboard
+ *Documentation:
+   - `détection de la fraude à la carte bancaire.pdf` → Project overview (French)
+   - `Rapport_Detection_De_Fraude.pdf` → Full technical report (French)
+   - `fraud_detection.pptx` → Presentation slides
+   - `Detection_fraud_CB_planning.xlsx` → Project planning & timeline
 
-## Objectifs du Projet
+## Project Objectives
 
-1. Développer un modèle de détection de fraude précis
-2. Créer une application interactive pour la détection en temps réel
-3. Mettre en place un tableau de bord pour la visualisation des données
-4. Documenter les résultats et les méthodologies utilisées
+1. Build a highly accurate fraud detection model
+2. Develop an interactive real-time fraud detection application
+3. Create an interactive dashboard for data visualization and monitoring
+4. Fully document methodologies, results, and implementation
 
-## Technologies Utilisées
+## Technologies Used
 
-- Python pour l'analyse de données et le machine learning
-- Jupyter Notebook pour le développement et l'analyse
-- Power BI pour la visualisation des données
-- Application web pour l'interface utilisateur
+- **Python** – Data analysis and machine learning
+- **Jupyter Notebook** – Exploratory data analysis and model development
+- **Scikit-learn, XGBoost, LightGBM, etc.** – ML algorithms
+- **Power BI** – Interactive data visualization dashboard
+- **Streamlit / Flask / FastAPI** – Web application for real-time prediction
+- **Pandas, NumPy, Matplotlib, Seaborn** – Data manipulation and visualization
+## Installation & Usage
 
-## Installation et Utilisation
+ 1. Clone the repository
 
-1. Cloner le repository
-2. Installer les dépendances Python requises
-3. Exécuter le notebook Jupyter pour l'analyse
-4. Lancer l'application de détection de fraude
+ 2. Install Python dependencies
 
+ 3. Explore the analysis and train models
+
+ 4. Launch the fraud detection web application
 
